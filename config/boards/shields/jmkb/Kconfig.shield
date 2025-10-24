@@ -1,0 +1,5 @@
+config SHIELD_JMKB_LEFT
+    def_bool $(shields_list_contains,jmkb_left)
+
+config SHIELD_JMKB_RIGHT
+    def_bool $(shields_list_contains,jmkb_right)

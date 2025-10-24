@@ -1,0 +1,11 @@
+file_format: "1"
+id: jmkb
+name: JMKB
+type: shield
+url: https://github.com/jumoon9617/keyboard-shield-module
+requires: [seeeduino_xiao_ble]
+features:
+  - keys
+siblings:
+  - jmkb_left
+  - jmkb_right
