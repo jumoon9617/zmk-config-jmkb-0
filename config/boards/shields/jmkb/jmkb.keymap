@@ -31,23 +31,24 @@
             // |       |     |     |      |      |      |                   |      |       |       |      |       |       |
             // |       |     |     |      |      |      |                   |      |       |       |      |       |       |
             bindings = <
-                &kp F1 &kp F2 &kp F3   &kp F4   &kp F5     &kp F6               &kp F7 &kp F8   &kp F9   &kp F10   &kp F11 &kp F12
-                &trans &trans &trans   &kp UP   &kp DOLLAR &kp PRCNT            &trans &trans   &kp UP   &trans    &trans  &trans
-                &trans &trans &kp LEFT &kp DOWN &kp RIGHT  &trans               &trans &kp LEFT &kp DOWN &kp RIGHT &trans  &trans
-                &trans &trans &trans   &trans   &trans     &trans               &trans &trans   &trans   &trans    &trans  &trans 
+                &kp F1       &kp F2       &kp F3       &kp F4       &kp F5     &kp F6               &kp F7 &kp F8   &kp F9     &kp F10   &kp F11 &kp F12
+                &trans       &trans       &trans       &kp UP       &kp DOLLAR &kp PRCNT            &trans &trans   &kp UP     &trans    &trans  &trans
+                &trans       &trans       &kp LEFT     &kp DOWN     &kp RIGHT  &trans               &trans &kp LEFT &kp DOWN   &kp RIGHT &trans  &trans
+                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_CLR &bt BT_CLR_ALL       &trans &trans   &bt BT_NXT &trans    &trans  &trans 
+                &trans       &trans       &trans       &trans       &trans     &trans               &trans &trans   &trans     &trans    &trans  &trans 
             >;
         };
 
         raise_layer {
             display-name = "Raise Layer";
             // ------------------------------------------------------------------------------------------------------------
-            // |   @   |  !  |  @  |  #   |  $   |  %   |                   |  ^   |   &   |   *   |  (   |   )   |   _   |
+            // |       |  !  |  @  |  #   |  $   |  %   |                   |  ^   |   &   |   *   |  (   |   )   |   _   |
             // |       |     |  1  |  2   |  3   |  0   |                   |      |       |       |      |       |   +   |
             // |       |     |  4  |  5   |  6   |  -   |                   |      |       |       |      |   :   |   "   |
             // |       |     |  7  |  8   |  9   |  +   |                   |      |       |       |      |       |  "|"  |
             // |       |     |     |      |      |      |                   |      |       |       |      |   {   |   }   |
             bindings = <
-                &kp AT &kp EXCL &kp AT &kp HASH  &kp DOLLAR &kp PRCNT        &kp CARET &kp AMPS &kp ASTRK &kp LPAR &kp RPAR  &kp UNDER
+                &trans &kp EXCL &kp AT &kp HASH  &kp DOLLAR &kp PRCNT        &kp CARET &kp AMPS &kp ASTRK &kp LPAR &kp RPAR  &kp UNDER
                 &trans &trans   &kp N1 &kp N2    &kp N3     &kp N0           &trans    &trans   &trans    &trans   &trans    &kp PLUS
                 &trans &trans   &kp N4 &kp N5    &kp N6     &kp MINUS        &trans    &trans   &trans    &trans   &kp COLON &kp DQT
                 &trans &trans   &kp N7 &kp N8    &kp N9     &kp PLUS         &trans    &trans   &trans    &trans   &trans    &kp PIPE
